@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>척군 | 컴퓨터공학 포트폴리오</title>
+<style>
+*{box-sizing:border-box}html{background:#f7f6ef;color:#202c29;font:16px/1.75 system-ui,sans-serif;word-break:keep-all}body{max-width:960px;margin:auto;padding:24px clamp(20px,5vw,60px) 32px}header,footer{display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #aab5ab;padding:12px 0}a{color:#116146;text-underline-offset:4px}a:focus-visible{outline:3px solid #aa6500;outline-offset:4px}h1{font-size:clamp(3.6rem,12vw,7rem);letter-spacing:-.07em;line-height:1;margin:.2em 0}h2{font-size:2rem;margin:.2em 0 .6em}h3{font-size:1.3rem;margin:0}p{max-width:62ch}main>section{padding:clamp(28px,5vw,58px) 0;border-bottom:1px solid #aab5ab}.lead{margin:0;color:#426254}.feature{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px;align-items:center}figure{margin:0;padding:24px;background:#193c32;color:#e8f6dc;border-radius:8px}code,pre{font-family:ui-monospace,monospace}pre{white-space:pre-wrap;margin:0;font-size:.95rem}figcaption{margin-top:18px;color:#b7d6bf;font-size:.85rem}footer{border:0;font-size:.9rem}@media(max-width:640px){.feature{grid-template-columns:1fr}figure{padding:18px}}
+</style>
+<header><strong>척군 / 포트폴리오</strong><a href="https://github.com/qjun0408-creator">GitHub ↗</a></header>
+<main>
+<section><p class="lead">한국외국어대학교 · 컴퓨터공학</p><h1>척군</h1><p>운영체제와 컴파일러를 공부하고 있습니다. 이번 학기에 다룬 두 가지 주제를 짧은 예시와 함께 정리했습니다.</p></section>
+<section class="feature"><div><p class="lead">운영체제 / Pintos</p><h2>명령줄에서 프로그램까지</h2><p>사용자가 입력한 한 줄의 명령은 프로그램 안에서 어떤 모습일까요? Pintos 과제에서 살펴본 것은 실행 파일 이름과 인자를 나누고 사용자 스택에 배치하는 과정입니다.</p><p>예시에서 프로그램 이름도 인자 수에 포함됩니다. 마지막 포인터는 인자 목록의 끝을 표시합니다.</p></div>
+<figure><pre><code>echo hello pintos
+
+argc     = 3
+argv[0]  → "echo"
+argv[1]  → "hello"
+argv[2]  → "pintos"
+argv[3]  → NULL</code></pre><figcaption>명령 한 줄을 argc와 argv로 표현한 예</figcaption></figure></section>
+<section><p class="lead">컴파일러 / 수업 노트</p><h2>LR 분석표 읽기</h2><p>문법 규칙 옆의 점을 움직여 가며 상태 전이를 그리는 연습을 했습니다. 예를 들어 <code>S → a · b</code>는 <code>a</code>까지 읽었다는 뜻입니다. 다음 입력이 <code>b</code>이면 이를 읽고 <code>S → a b ·</code>를 포함하는 상태로 이동합니다.</p><p>이 작은 예를 기준으로 상태 그림과 분석표를 나란히 보면, 표의 shift 항목이 그림의 어느 화살표에 해당하는지 확인할 수 있습니다.</p></section></main>
+<footer><span>척군 · 2026</span><a href="https://github.com/qjun0408-creator/qjun0408-creator">프로필 README ↗</a></footer></html>
